@@ -36,6 +36,7 @@ partition work, GSI installs and a desktop agent console.
 | --- | --- | --- | --- |
 | [Shelby-VibeCode-21](https://github.com/Shelby746/Shelby-VibeCode-21) | Windows | Electron 33, React 19, TypeScript | [v2.0.0](https://github.com/Shelby746/Shelby-VibeCode-21/releases/tag/v2.0.0) |
 | [Shelby_Recovery_Tool_V2.2_Source](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source) | Windows | Python, PySide6, PyInstaller | [v2.2.0](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source/releases/tag/v2.2.0) |
+| [GSI Flash Tool v2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1) | Windows | Batch, antumbra, platform-tools | [v2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1/releases/tag/v2.1) |
 | [Shelby Recovery Tool — Android](https://github.com/Shelby746/shelby-recovery-tool-android) | Android | Kotlin, USB OTG | [v2.0](https://github.com/Shelby746/shelby-recovery-tool-android/releases/tag/v2.0) |
 | [Shelby Recovery ADB Tool v1.9](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code) | Android | Kotlin, Jetpack Compose | [Source_release](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code/releases/tag/Source_release) |
 | [Shelby Recovery Tool — Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version) | Linux x64 | Electron | [v1.0.0-trial](https://github.com/Shelby746/shelby-recovery-tool-linux-version/releases/tag/v1.0.0-trial) |
