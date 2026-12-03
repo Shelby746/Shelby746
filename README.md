@@ -28,5 +28,6 @@
 
 ## Notes
 
-Builds are published under each repository's **Releases** page. Bug reports are
-handled through repository issues.
+Source, tools and build resources are committed in each repository. Compiled
+builds and release archives are published under each repository's **Releases**
+page. Bug reports are handled through repository issues.
