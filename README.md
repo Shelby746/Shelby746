@@ -2,7 +2,7 @@
 
 # Shelby746
 
-**Android device servicing · MediaTek flashing · desktop tooling**
+**Android device servicing · MediaTek flashing · Android AI coding · desktop tooling**
 
 Local-first utilities for repairing, reflashing and recovering Android hardware.
 Protocol-level ADB and Fastboot over USB OTG, scatter-firmware flashing,
@@ -34,6 +34,7 @@ partition work, GSI installs and a desktop agent console.
 
 | Repository | Platform | Stack | Latest release |
 | --- | --- | --- | --- |
+| [Shelby Vibecode — Android](https://github.com/Shelby746/shelby-vibecode-android) | Android | Kotlin, Jetpack Compose | [v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6) |
 | [Shelby-VibeCode-21](https://github.com/Shelby746/Shelby-VibeCode-21) | Windows | Electron 33, React 19, TypeScript | [v2.0.0](https://github.com/Shelby746/Shelby-VibeCode-21/releases/tag/v2.0.0) |
 | [Shelby_Recovery_Tool_V2.2_Source](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source) | Windows | Python, PySide6, PyInstaller | [v2.2.0](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source/releases/tag/v2.2.0) |
 | [GSI Flash Tool v2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1) | Windows | Batch, antumbra, platform-tools | [v2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1/releases/tag/v2.1) |
@@ -41,6 +42,8 @@ partition work, GSI installs and a desktop agent console.
 | [Shelby Recovery ADB Tool v1.9](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code) | Android | Kotlin, Jetpack Compose | [Source_release](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code/releases/tag/Source_release) |
 | [Shelby Recovery Tool — Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version) | Linux x64 | Electron | [v1.0.0-trial](https://github.com/Shelby746/shelby-recovery-tool-linux-version/releases/tag/v1.0.0-trial) |
 | [Shelby Recovery Tool v1.0.0](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release) | Windows | Electron, JavaScript | [Source_release](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release/releases/tag/Source_release) |
+
+**Shelby Vibecode community:** [t.me/flashzingtoolx](https://t.me/flashzingtoolx) — full source unlocks at 800 members.
 
 ## What the projects share
 
