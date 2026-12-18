@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Shelby746 developer toolkit banner — Android, Windows, Linux and SHA-256 documented releases" width="100%" />
-
 # Shelby746
 
 **Android servicing · MediaTek flashing · local-first AI coding**
