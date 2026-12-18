@@ -25,58 +25,47 @@ partition work, GSI installs and a desktop agent console.
 
 ## Featured: Shelby Vibecode V3.6 (Android)
 
-**Shelby Vibecode** is an AI coding agent that runs a complete Linux coding
-environment on the phone itself. No desktop, no root, no separate terminal app:
-chat, plan, build, run commands, edit files and ship work from one APK.
+**Shelby Vibecode** is a complete AI coding environment on your phone. No desktop,
+no root, no separate terminal app: chat, plan, build, run commands, edit files and
+ship work from one signed APK.
 
-**Current stable release: [v3.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6) — build 360**
-[Download `Shelby-Vibecode-3.6-release.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v3.6/Shelby-Vibecode-3.6-release.apk)
+**Stable release: [v3.6 — build 360](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6)**
+· [Download `Shelby-Vibecode-3.6-release.apk`](https://github.com/Shelby746/shelby-vibecode-android/releases/download/v3.6/Shelby-Vibecode-3.6-release.apk)
 · 13.4 MB · SHA-256 `d9cd47f3e076dc713a8f43a163da8676b89b2f165ae855ae27979941f8e5f690`
+
+![Shelby Vibecode V3.6: home screen and About / update screen](https://raw.githubusercontent.com/Shelby746/shelby-vibecode-android/main/docs/screenshots/shelby-vibecode-3.6.png)
 
 ### What's new in 3.6
 
-- **GitHub Copilot sign-in fixed.** The connect sheet reads the provider's own
-  sign-in methods, fills the active form fields and starts the device-code flow
-  with the method ID the local engine expects — no more HTTP 500
-  "OAuth method not found". The sheet polls until sign-in completes.
-- **Project folder moved into the + sheet.** The composer no longer carries a
-  folder chip. **+ → Project folder** opens the picker with workspace session
-  counts, the current folder marked and **New project folder**. Picking another
-  folder for an open chat moves that session on the engine; rejected moves show
-  the error instead of failing silently.
-- **ShellDeck mini terminal in every chat.** A compact **SHELLDECK mini** bar
-  sits above the composer with the latest history line plus **erase**, **clear**
-  and **open**; tapping the label expands the embedded console with **back**.
-  History stays on disk and is never erased automatically.
-- **Unrestricted mode up to 10,000 lines.** Fullscreen prompt editor with a live
-  line counter.
-- **Classic background by default, glass on request.** Opens on the V2.6
-  background with transparent panels; the optional liquid-glass theme (backdrop
-  blur, dim, motion toggle) stays off unless chosen in Settings. Original V2.6
-  logo artwork kept unchanged.
-- **Important-only notifications.** Only finished background runs, failed runs,
-  usage limits and generated files are sent, with shared options in the
-  notification panel and Notifications screen.
-- **Smaller changes.** Microphone moved slightly right and send moved up in the
-  composer; raised home dock; top bar always reads `Shelby VibeCode V3.6`;
-  duplicate background-run notification removed; daily in-app update check.
+- **GitHub Copilot sign-in fixed.** The connect sheet reads the provider's sign-in
+  methods, fills the active fields and starts the device-code flow with the
+  expected method ID, then polls until sign-in completes.
+- **Project folder in the + sheet.** Open **+ → Project folder** to pick a workspace
+  or create one. Changing the folder of an open chat moves that session on the engine.
+- **ShellDeck mini terminal.** A compact bar above every chat composer shows the
+  latest line with erase, clear and open; history stays on disk and is never auto-erased.
+- **Unrestricted mode up to 10,000 lines.** Fullscreen prompt editor with live line count.
+- **Classic background by default, glass on request.** V2.6 wallpaper and transparent
+  panels open by default; the optional liquid-glass theme stays off until chosen.
+- **Important-only notifications.** Finished background runs, failed runs, usage limits
+  and generated files only, with shared options in the notification panel and screen.
+- **Composer and home polish.** Microphone slightly right, send higher, raised dock,
+  top bar `Shelby VibeCode V3.6`, original V2.6 logos kept.
 
 ### Version history
 
 | Version | Highlights |
 | --- | --- |
-| [v3.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6) | GitHub Copilot sign-in fix, Project folder in the + sheet, ShellDeck mini terminal in chats, 10,000-line unrestricted prompt, classic default background with optional glass theme, notification options, important-only notices, composer polish. |
-| [v2.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6) | Model sheet stops at the sheet edge, unified Settings spacing rhythm, centred top bar, rebuilt Reset IP panel, notification shade cards, four new wallpapers, 53 bundled skills, 40 interface languages, six themes, daily update check. |
+| [v3.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6) | GitHub Copilot sign-in fix, Project folder in the + sheet, ShellDeck mini terminal in chats, 10,000-line prompt, classic default background with optional glass theme, notification options, composer refinements. |
+| [v2.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6) | Edge-to-edge model sheet, unified Settings spacing, centred top bar, rebuilt Reset IP panel, notification shade cards, four wallpapers, 53 skills, 40 languages, six themes, daily update check. |
 | [v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6) | First public Android release: local Linux userland, agent chat, Build mode, Skills, Memory, scheduled tasks, in-app browser and backups. |
 
-Existing v1.6 and v2.6 installs see v3.6 on their next update check and show the
-update popup, then download the APK and hand it to the Android installer. The
-updater reads public release metadata once a day; **Check for updates** in About
-checks immediately.
+Installed v1.6 and v2.6 builds see v3.6 on their next update check and show the
+update prompt, then download the APK and hand it to the Android installer.
 
-> **Release rule.** Releases carry the signed stable APK only. The full source
-> stays private and unlocks for everyone when the community reaches **800
-> members** on [Telegram](https://t.me/flashzingtoolx).
+> **Release rule.** Releases carry the signed stable APK only. Source stays private
+> and unlocks for everyone at **800 members** in the
+> [Telegram community](https://t.me/flashzingtoolx).
 
 ---
 
@@ -84,7 +73,7 @@ checks immediately.
 
 | Platform | Work |
 | --- | --- |
-| **Android** | ADB and Fastboot implemented over the USB Host API, so one phone can service another over USB OTG. Firmware flashing, GSI, root and partition workflows. Also Shelby Vibecode V3.6, a local-first AI coding agent. |
+| **Android** | ADB and Fastboot over USB OTG for firmware flashing, GSI, root and partition workflows. Also Shelby Vibecode V3.6, a local-first AI coding agent. |
 | **Windows** | MediaTek scatter flashing with Download Agent and auth handling, Fastboot, Transsion package tools and a portable build with no installer. |
 | **Linux** | The MediaTek flashing backend packaged for x64 desktops as a self-contained Electron bundle. |
 
@@ -101,7 +90,7 @@ checks immediately.
 | [Shelby Recovery Tool — Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version) | Linux x64 | Electron | [v1.0.0-trial](https://github.com/Shelby746/shelby-recovery-tool-linux-version/releases/tag/v1.0.0-trial) |
 | [Shelby Recovery Tool v1.0.0](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release) | Windows | Electron, JavaScript | [Source_release](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release/releases/tag/Source_release) |
 
-**Shelby Vibecode community:** [t.me/flashzingtoolx](https://t.me/flashzingtoolx) — full source unlocks at 800 members.
+**Shelby Vibecode community:** [t.me/flashzingtoolx](https://t.me/flashzingtoolx) — source unlocks at 800 members.
 
 ## What the projects share
 
