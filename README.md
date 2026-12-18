@@ -37,26 +37,67 @@ ship work from one signed APK.
 
 ### What's new in 3.6
 
-- **GitHub Copilot sign-in fixed.** The connect sheet reads the provider's sign-in
-  methods, fills the active fields and starts the device-code flow with the
-  expected method ID, then polls until sign-in completes.
-- **Project folder in the + sheet.** Open **+ → Project folder** to pick a workspace
-  or create one. Changing the folder of an open chat moves that session on the engine.
-- **ShellDeck mini terminal.** A compact bar above every chat composer shows the
-  latest line with erase, clear and open; history stays on disk and is never auto-erased.
-- **Unrestricted mode up to 10,000 lines.** Fullscreen prompt editor with live line count.
+- **Key Vault for multi-country API keys.** Many keys per provider, encrypted at rest
+  with AES-256-GCM under a key derived from the app signing certificate. Pick Failover
+  (first healthy key; skips a key that failed in the last five minutes) or Round-robin
+  (advances on each turn, per provider). Per-key Test (8-second GET budget; status,
+  latency and model count), Copy, enable switch and Remove, plus Test all and
+  Remove all. With two or more enabled keys, a key-related provider error marks the
+  current key failed, switches to the next healthy key and retries.
+- **331-endpoint Key Vault Catalog.** Search and region filters: Europe (84), Asia
+  (81), North America (76), Global (28), Local (20), Middle East (15), Oceania (13),
+  South America (9), Africa (5). Sixteen provider presets prefill base URL, auth type
+  and test path; the catalog is reference data only and template rows need their
+  placeholders filled.
+- **Trace Detail levels.** Quiet, Standard (default), Detailed, Debug or Raw stored
+  across restarts. The screen notes that nothing there changes what the model
+  receives; no chat-filtering effect is claimed here.
+- **Studio image and video formats.** Images as PNG, JPG, WEBP, GIF or SVG at four
+  size presets: raster images come from Pollinations (Flux) and are re-encoded on
+  device; SVG is a local poster. Video as MP4, WEBM, MOV or GIF is a local on-device
+  frame render at 640×360, 20 fps, 60 frames, labelled "Shelby VibeCode V3.6 · local
+  render" in the picture - not remote text-to-video. Files save under `Outputs/<date>/`.
+- **Full ShellDeck terminal plus mini bar.** help, about, tools, txt, pptx, py when
+  device Python is present, clear and anything else in /system/bin/sh. The mini bar
+  above every chat composer offers erase, clear, open and back, and history stays on
+  disk in `filesDir/shelldeck/history.txt`, never auto-erased.
+- **Reasoning effort and Prompt Forge strength.** Models that expose reasoning
+  variants get an effort control (labelled Effort or Reasoning level, depending on
+  the layout) with Default plus model variants such as low, medium, high and max; high
+  and max are marked "Thinks longer, answers slower" in the Reasoning level sheet.
+  Prompt Forge keeps four built-in plus custom slots (up to 1,000,000 characters each)
+  and a strength dial: Off, Standard, Deep or Maximum. These are options, not measured
+  speed or accuracy claims.
+- **Fast Start tour.** A skippable six-second V3.6 onboarding replay (Brand, Prompt
+  Forge, Key Vault, ShellDeck, Outputs, Ready), replayable from the drawer, About or
+  Login; not an install-speed benchmark.
+- **Notification panel.** The Home bell (unread badge, 99+ cap) opens a glass panel
+  below the top bar with All / Runs / System / Downloads filters, Mark all read,
+  per-item action and dismiss, Clear all and Notification options. Only failed runs,
+  finished background runs, usage limits and generated files are kept, capped at 40
+  entries. Options include Shelby notifications (Android permission requested only
+  from that switch), Live activity, notification settings, Sound on completion,
+  Token progress bar, Answer when finished and Chimes.
+- **10,000-line Unrestricted mode prompt.** Fullscreen native editor with live line
+  counter, clamping past 10,000 lines ("Limited to 10,000 lines - extra lines were
+  left out."), Restore default and blank-save fallback to the built-in prompt.
 - **Classic background by default, glass on request.** V2.6 wallpaper and transparent
   panels open by default; the optional liquid-glass theme stays off until chosen.
-- **Important-only notifications.** Finished background runs, failed runs, usage limits
-  and generated files only, with shared options in the notification panel and screen.
-- **Composer and home polish.** Microphone slightly right, send higher, raised dock,
-  top bar `Shelby VibeCode V3.6`, original V2.6 logos kept.
+  Original V2.6 logos kept; the top bar always reads `Shelby VibeCode V3.6`.
+- **Top bar, navigation and composer fixes.** Brand line above page titles, title
+  centred on the bar, back cluster left, search icon first in the action cluster,
+  grouped drawer with icons, raised home dock, microphone slightly right and send
+  higher; Project folder moved into the + sheet.
+- **GitHub Copilot sign-in fixed.** The connect sheet reads the provider's own
+  sign-in methods, fills the expected fields and starts the device-code flow with the
+  right method ID (no more HTTP 500 "OAuth method not found"). Duplicate background
+  run notices are removed, and session move errors are reported instead of silent.
 
 ### Version history
 
 | Version | Highlights |
 | --- | --- |
-| [v3.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6) | GitHub Copilot sign-in fix, Project folder in the + sheet, ShellDeck mini terminal in chats, 10,000-line prompt, classic default background with optional glass theme, notification options, composer refinements. |
+| [v3.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6) | Multi-country Key Vault with encrypted multi-key store and 331-endpoint catalog, Trace Detail levels, Studio image/video formats, full ShellDeck terminal and mini bar, notification panel, 10,000-line prompt editor, six-second Fast Start tour, reasoning effort and Forge strength, top bar and composer fixes, Copilot sign-in fix, V2.6 background by default with optional glass. |
 | [v2.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v2.6) | Edge-to-edge model sheet, unified Settings spacing, centred top bar, rebuilt Reset IP panel, notification shade cards, four wallpapers, 53 skills, 40 languages, six themes, daily update check. |
 | [v1.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v1.6) | First public Android release: local Linux userland, agent chat, Build mode, Skills, Memory, scheduled tasks, in-app browser and backups. |
 
