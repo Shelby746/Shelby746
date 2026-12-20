@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="assets/banner.gif" alt="Shelby746 developer toolkit banner — Android, Windows and Linux builds with documented SHA-256 releases" width="100%" />
+
 # Shelby746
 
 **Android servicing · MediaTek flashing · local-first AI coding**
 
-Native tools for phones, Windows and Linux. Direct downloads, documented limits and published SHA-256 hashes.
+Native tools for phones, Windows and Linux — direct downloads, documented limits and a SHA-256 you can check yourself.
 
 <sub><kbd>Android 8.0+ arm64</kbd> &nbsp; <kbd>Windows 10/11 x64</kbd> &nbsp; <kbd>Linux x86-64</kbd> &nbsp; <kbd>AGPL-3.0-or-later fork</kbd></sub>
 
@@ -28,9 +30,9 @@ Native tools for phones, Windows and Linux. Direct downloads, documented limits 
 
 </div>
 
-> Every modern Android phone can act as a USB host and run a Linux userland, yet MediaTek servicing still sends you hunting for a Windows desktop, the matching scatter file, the right Download Agent and a compatible driver package.
+> A modern Android phone can already host USB devices and run a Linux userland. MediaTek servicing is the part that still sends you hunting for a Windows desktop, the matching scatter file, the right Download Agent and a compatible driver package.
 >
-> **Shelby746 builds the toolkit around the phone.** A signed Android AI coding environment, native USB OTG ADB and Fastboot utilities, Python and Electron recovery tools for Windows and Linux, and a desktop console for the OpenCode engine — local-first, direct-download, and documented down to the SHA-256.
+> **Shelby746 builds the toolkit around the phone.** A signed Android AI coding environment, native USB OTG ADB and Fastboot utilities, Python and Electron recovery tools for Windows and Linux, and a desktop console for the OpenCode engine — local-first, direct downloads, and checked down to the SHA-256.
 
 <br />
 
@@ -46,7 +48,7 @@ Native tools for phones, Windows and Linux. Direct downloads, documented limits 
 
 </div>
 
-Build 360 was checked on a physical arm64 phone running Android 17 at 1080 × 2362. It installs over v2.6 with app data kept, and the top bar reads `Shelby VibeCode V3.6`.
+Build 360 was tested on a physical arm64 phone running Android 17 at 1080 × 2362. It installs over v2.6 with app data kept, and the top bar reads `Shelby VibeCode V3.6`.
 
 | Check | Result |
 | :--- | :--- |
@@ -70,7 +72,7 @@ Build 360 was checked on a physical arm64 phone running Android 17 at 1080 × 23
 >
 > <kbd>Android · Windows · Linux · direct downloads, no app store</kbd>
 
-Direct downloads only — no app store and no Shelby account. Every link goes to the matching GitHub release; SHA-256 values for every primary asset are listed under [Commands](#cli--commands).
+Every link goes straight to its GitHub release — no app store, no Shelby account. SHA-256 values for every primary asset are listed under [Commands](#cli--commands).
 
 | Platform | Requirements | Direct Download |
 | :--- | :--- | :--- |
@@ -90,7 +92,7 @@ Direct downloads only — no app store and no Shelby account. Every link goes to
 3. **Windows / Linux MediaTek tools** — install the vendor USB driver first, then load a scatter file with its preloader, select the Download Agent that matches the chipset and add an auth file only if the chipset requires one. Extract portable bundles anywhere; no installer or background service is needed.
 4. **SHELBY VIBECODER 02** — run the per-user installer or the single-file portable EXE, pick a working directory in the project bar and choose the model provider in Settings. Windows SmartScreen may warn because the executables are unsigned; verify the SHA-256 first.
 
-> **Back up first.** Flashing, erasing, GSI installation, bootloader unlock and relock modify partitions, can wipe data and can brick a device when images do not match the chipset and model. Keep stock firmware and a partition backup before writing, and do not unplug USB during a flash.
+> **Back up first.** Flashing, erasing, GSI installation, bootloader unlock and relock all touch partitions. With mismatched images they can wipe data or brick the device. Keep stock firmware and a partition backup before you write, and leave the USB cable plugged in during a flash.
 
 <br />
 
@@ -98,7 +100,7 @@ Direct downloads only — no app store and no Shelby account. Every link goes to
 >
 > <kbd>Nine builds · three host platforms · one toolkit</kbd>
 
-Nine builds across three host platforms. Each one owns a specific job, host and target — and states plainly whether it ships source, a bundle or binaries only.
+Nine builds across three host platforms. Each build does one job for one kind of host and target — and says plainly whether it ships source, a bundle or binaries only.
 
 | Job | Build | Host → target | Distribution |
 | :--- | :--- | :--- | :--- |
@@ -118,7 +120,7 @@ Nine builds across three host platforms. Each one owns a specific job, host and 
 >
 > <kbd>Ten repositories · nine projects + this profile</kbd>
 
-All ten repositories on this profile: nine project repositories and the profile README itself.
+All ten repositories on this profile, in one table: nine project repositories, plus the README you are reading.
 
 | Repository | Role | Platform | Stack / license | Latest release |
 | :--- | :--- | :--- | :--- | :--- |
@@ -146,6 +148,8 @@ All ten repositories on this profile: nine project repositories and the profile 
 > ### Under the Hood
 >
 > <kbd>Native Android · MediaTek engine · local-first desktop</kbd>
+
+What runs where, and what it is built on:
 
 ```text
 Android arm64
@@ -178,7 +182,7 @@ Upstream engine in the desktop recovery tools: penumbra → antumbra (penumbra-M
 >
 > <kbd>Download checks · build notes · full SHA-256 list</kbd>
 
-Verify a download, pair a desktop engine, run the Recovery Tool 2.2 self-test or launch the Linux bundle from a terminal. Full SHA-256 values and build notes are in the collapsed section below.
+Check a download, pair a desktop engine, run the Recovery Tool 2.2 self-test or start the Linux bundle right from a terminal. Every SHA-256 value and build note sits in the collapsed section below.
 
 ```powershell
 Get-FileHash .\Shelby-Vibecode-3.6-release.apk -Algorithm SHA256
@@ -256,6 +260,8 @@ c697d4c445ada895a82ad63d6226c6be222a1698eef5210f0d2e79f82b4e6f9c  Shelby-Recover
 >
 > <kbd>Local-first · labelled builds · documented limits</kbd>
 
+Four habits that shape every release.
+
 **Local-first, no Shelby account.** None of the tools requires a Shelby sign-in or hosted Shelby service. VIBECODER keeps settings and transcripts on the local machine, Recovery Tool 2.2 keeps its data folder beside the EXE, and VibeCode runs its engine on `127.0.0.1`.
 
 **Label the build for what it is.** Trial builds say trial. Initial releases say initial. Unsigned executables say unsigned. Source archives are published only where redistribution allows, and every repository says whether it carries source, a bundle or docs only.
@@ -264,13 +270,15 @@ c697d4c445ada895a82ad63d6226c6be222a1698eef5210f0d2e79f82b4e6f9c  Shelby-Recover
 
 **Credit the stack.** The toolkit stands on open-source work: `shomykohai/penumbra` (antumbra), Google Android platform-tools (Apache-2.0), the OpenCode CLI, Magisk (topjohnwu, GPL-3.0, included with the GSI Flash Tool 2.1 folder), IBM Plex fonts (SIL OFL) and the upstream driver and tool authors listed in each repository.
 
+**In one line:** tools that say what they are, let you verify the hash and stay yours.
+
 <br />
 
 > ### Support
 >
 > <kbd>Telegram community · issue tracker · release notes</kbd>
 
-Release notes, builds, support and the VibeCode source counter live in the Telegram community. For a bug, open an issue on the repository that matches the tool and include the host device, Android version, target chipset, the operation attempted and the relevant log. For flashing failures attach the session log rather than a screenshot of it.
+Release notes, builds, help and the VibeCode source counter live in the Telegram community. Found a bug? Open an issue on the repository that matches the tool and tell us the host device, Android version, target chipset, what you tried and the relevant log. If a flash fails, attach the session log itself — a screenshot hides the lines we need.
 
 <div align="center">
 
