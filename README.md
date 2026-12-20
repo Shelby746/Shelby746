@@ -1,22 +1,38 @@
 <div align="center">
-
-# SHELBY DEVELOPER
-
-**Android tooling · MediaTek recovery · local-first AI**
-
-I build practical software for Android and the desktop — tools that run close to the metal and keep your data close to you.
-
-[About](#about) &nbsp;·&nbsp; [What I Build](#what-i-build) &nbsp;·&nbsp; [Toolbox](#toolbox) &nbsp;·&nbsp; [How I Work](#how-i-work) &nbsp;·&nbsp; [Connect](#connect)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:6C5CE7&height=220&section=header&text=SHELBY%20DEVELOPER&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20Tooling%20%E2%80%A2%20MediaTek%20Recovery%20%E2%80%A2%20Local-first%20AI&descAlignY=58&descSize=17" width="100%" alt="Shelby Developer" />
 </div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=640&lines=Android+Tooling+%26+Recovery+Engineering;MediaTek+BROM+%E2%80%A2+Preloader+%E2%80%A2+Download+Agent;Local-first+AI+Developer+Tools;Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Rust" alt="Typing animation" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/Shelby746/shelby-vibecode-android/releases"><img src="https://img.shields.io/github/v/release/Shelby746/shelby-vibecode-android?style=for-the-badge&logo=android&color=0A84FF&label=Shelby%20VibeCode" alt="Shelby VibeCode latest release" /></a>
+  <a href="https://github.com/Shelby746?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/Shelby746"><img src="https://img.shields.io/github/followers/Shelby746?style=for-the-badge&logo=github&color=0A84FF&label=Followers" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Shelby746&style=for-the-badge&color=6C5CE7&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://t.me/flashzingtoolx"><img src="https://img.shields.io/badge/Telegram-@flashzingtoolx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</div>
+
+<p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#what-i-build">What I Build</a> &nbsp;·&nbsp;
+  <a href="#featured-work">Featured Work</a> &nbsp;·&nbsp;
+  <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
+  <a href="#github-stats">GitHub Stats</a> &nbsp;·&nbsp;
+  <a href="#how-i-work">How I Work</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
+</p>
 
 ---
 
 ## ABOUT
 
-I'm Shelby, a developer working where Android internals, MediaTek recovery and AI-assisted development meet. I like problems with physical edges: phones that need to be brought back, drivers that refuse to cooperate, and tools that keep working when the network does not.
+**I'm Shelby — a developer building tools where Android internals, MediaTek recovery and AI-assisted development meet.**
 
-My work is built around a simple principle: **your device and your data stay yours.** That means local engines on loopback, no Shelby accounts or hosted backends, and documentation that states what is required and what has not been tested yet.
+I like problems with physical edges: phones that need to be brought back, drivers that refuse to cooperate, and software that keeps working when the network does not. My work spans native Android apps, Windows and Linux recovery toolkits, and local-first AI developer tools.
+
+Every project is built around one principle: **your device and your data stay yours.** That means local engines on loopback, no Shelby accounts or hosted backends, and documentation that states clearly what is required and what has not been tested yet.
 
 | Focus | What I build |
 | :--- | :--- |
@@ -27,6 +43,8 @@ My work is built around a simple principle: **your device and your data stay you
 ---
 
 ## WHAT I BUILD
+
+> **Latest release — [Shelby VibeCode V4.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v4.6)** · Android 8.0+, arm64 · Centred top bars across the app, Shelby Auto Jailbreak option, 43-language interface, chat queueing and Tasks completed notifications.
 
 ### ON THE PHONE
 
@@ -48,7 +66,49 @@ My work is built around a simple principle: **your device and your data stay you
 
 ---
 
+## FEATURED WORK
+
+<div align="center">
+  <a href="https://github.com/Shelby746/shelby-vibecode-android"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shelby746&repo=shelby-vibecode-android&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&icon_color=6C5CE7" alt="Shelby VibeCode" /></a>
+  <a href="https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shelby746&repo=Shelby_Recovery_Tool_V2.2_Source&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&icon_color=6C5CE7" alt="Shelby Recovery Tool 2.2" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shelby746&repo=Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&icon_color=6C5CE7" alt="Shelby Recovery ADB Tool" /></a>
+  <a href="https://github.com/Shelby746/shelby-recovery-tool-linux-version"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shelby746&repo=shelby-recovery-tool-linux-version&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&icon_color=6C5CE7" alt="Shelby Recovery Tool for Linux" /></a>
+</div>
+
+---
+
 ## TOOLBOX
+
+<div align="center">
+
+**Languages & Frameworks**
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+<img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="GNU Bash" />
+
+**Platforms & Domains**
+
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+<img src="https://img.shields.io/badge/MediaTek-EC1C24?style=for-the-badge&logo=mediatek&logoColor=white" alt="MediaTek" />
+<img src="https://img.shields.io/badge/Fastboot%20%2F%20ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Fastboot / ADB" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+
+</div>
 
 | Category | Tools and technologies |
 | :--- | :--- |
@@ -57,6 +117,23 @@ My work is built around a simple principle: **your device and your data stay you
 | **Desktop** | Electron 33 · React 19 · PySide6 · PyInstaller · Node.js |
 | **Recovery** | MediaTek BROM / Preloader · scatter files · Download Agents · V5 (XFlash) and V6 (XML) · GSI · vbmeta · root |
 | **Practice** | SHA-256 verification · Git LFS · unsigned-build hygiene · driver and device bring-up · release packaging |
+
+---
+
+## GITHUB STATS
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shelby746&show_icons=true&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&icon_color=6C5CE7&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelby746&layout=compact&hide_border=true&bg_color=0D1117&title_color=0A84FF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Shelby746&hide_border=true&background=0D1117&stroke=30363D&ring=0A84FF&fire=6C5CE7&currStreakLabel=0A84FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shelby746&theme=github_dark" width="100%" alt="Profile summary" />
+</div>
 
 ---
 
@@ -79,8 +156,13 @@ My work is built around a simple principle: **your device and your data stay you
 
 Found a bug or a device that won't cooperate? Open an issue on the matching repository with your host OS, device, chipset, what you tried and the log. If a flash fails, attach the session log itself — a screenshot hides the lines needed to help.
 
+---
+
 <div align="center">
-
-<sub><b>SHELBY DEVELOPER</b> &nbsp;·&nbsp; <a href="https://github.com/Shelby746">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Shelby746?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://t.me/flashzingtoolx">Telegram</a></sub>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:0A84FF&height=150&section=footer&animation=fadeIn" width="100%" alt="Footer" />
 </div>
+
+<p align="center">
+  <sub><b>SHELBY DEVELOPER</b> &nbsp;·&nbsp; Android Tooling &nbsp;·&nbsp; MediaTek Recovery &nbsp;·&nbsp; Local-first AI</sub><br/>
+  <sub><a href="https://github.com/Shelby746">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Shelby746?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://t.me/flashzingtoolx">Telegram</a></sub>
+</p>
