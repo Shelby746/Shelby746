@@ -1,6 +1,6 @@
 <div align="center">
-  
-# Shelby746
+
+# SHELBY DEVELOPER
 
 **Android tooling · MediaTek recovery · local-first AI**
 
@@ -12,7 +12,7 @@ I build practical software for Android and the desktop — tools that run close 
 
 ---
 
-## About
+## ABOUT
 
 I'm Shelby, a developer working where Android internals, MediaTek recovery and AI-assisted development meet. I like problems with physical edges: phones that need to be brought back, drivers that refuse to cooperate, and tools that keep working when the network does not.
 
@@ -26,15 +26,15 @@ My work is built around a simple principle: **your device and your data stay you
 
 ---
 
-## What I Build
+## WHAT I BUILD
 
-### On the Phone
+### ON THE PHONE
 
 - **[Shelby VibeCode](https://github.com/Shelby746/shelby-vibecode-android)** — a local AI coding environment for Android 8.0+ arm64. Private Linux userland, agent engine on `127.0.0.1`, with chat, plan, build, terminal, browser, ShellDeck and Studio.
 - **[Shelby Recovery ADB Tool](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code)** — native ADB and Fastboot over USB OTG, built with Kotlin and Jetpack Compose. Full source published.
 - **[Shelby Recovery Tool for Android](https://github.com/Shelby746/shelby-recovery-tool-android)** — phone-hosted MediaTek recovery over USB OTG *(trial)*.
 
-### On the Desktop
+### ON THE DESKTOP
 
 - **[SHELBY VIBECODER 02](https://github.com/Shelby746/Shelby-VibeCode-21)** — Windows console around a bundled OpenCode CLI over ACP/stdio, built with Electron 33, React 19 and TypeScript.
 - **[Shelby Recovery Tool 2.2](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source)** — Python and PySide6 MediaTek recovery toolkit for Windows, with a 24-check self-test that runs without a phone attached.
@@ -42,13 +42,13 @@ My work is built around a simple principle: **your device and your data stay you
 - **[Shelby Recovery Tool for Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version)** — Electron bundle of the recovery toolkit for Linux x86-64 *(trial)*.
 - **[Shelby Recovery Tool 1.0.0](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release)** — the original Windows portable release with its source reading copy *(initial release)*.
 
-### Under the Hood
+### UNDER THE HOOD
 
 - **[penumbra-MTK](https://github.com/Shelby746/penumbra-MTK)** — fork of [`shomykohai/penumbra`](https://github.com/shomykohai/penumbra): a Rust crate, CLI (`antumbra`) and TUI for MediaTek recovery, covering V5 (XFlash) and V6 (XML) devices. Licensed AGPL-3.0-or-later; upstream documentation at [penumbra.itssho.my](https://penumbra.itssho.my/).
 
 ---
 
-## Toolbox
+## TOOLBOX
 
 | Category | Tools and technologies |
 | :--- | :--- |
@@ -60,7 +60,7 @@ My work is built around a simple principle: **your device and your data stay you
 
 ---
 
-## How I Work
+## HOW I WORK
 
 1. **Local-first by default.** No Shelby account, no hosted backend, no analytics pipeline. Sessions stay on the machine: VIBECODER under `%APPDATA%\SHELBY VIBECODER 02`, VibeCode's engine on loopback, Recovery Tool 2.2 data beside its executable.
 2. **Label every build.** Trials say trial. Initial releases say initial. Unsigned executables say unsigned. Source ships only where redistribution allows.
@@ -69,7 +69,7 @@ My work is built around a simple principle: **your device and your data stay you
 
 ---
 
-## Connect
+## CONNECT
 
 | Channel | Use it for |
 | :--- | :--- |
@@ -81,6 +81,6 @@ Found a bug or a device that won't cooperate? Open an issue on the matching repo
 
 <div align="center">
 
-<sub><a href="https://github.com/Shelby746">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Shelby746?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://t.me/flashzingtoolx">Telegram</a></sub>
+<sub><b>SHELBY DEVELOPER</b> &nbsp;·&nbsp; <a href="https://github.com/Shelby746">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Shelby746?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://t.me/flashzingtoolx">Telegram</a></sub>
 
 </div>
