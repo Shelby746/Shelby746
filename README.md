@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.gif" alt="Shelby746 developer toolkit banner — Android, Windows and Linux builds with documented SHA-256 releases" width="100%" />
+<img src="assets/banner.gif" alt="Shelby746 developer toolkit banner — Android, Windows and Linux builds, animated topic rail and documented SHA-256 releases" width="100%" />
 
 # Shelby746
 
 **Android servicing · MediaTek flashing · local-first AI coding**
 
-Native tools for phones, Windows and Linux — direct downloads, documented limits and a SHA-256 you can check yourself.
+Native tools for phones, Windows and Linux. Direct downloads, documented limits and a SHA-256 you can check yourself.
 
 <sub><kbd>Android 8.0+ arm64</kbd> &nbsp; <kbd>Windows 10/11 x64</kbd> &nbsp; <kbd>Linux x86-64</kbd> &nbsp; <kbd>AGPL-3.0-or-later fork</kbd></sub>
 
@@ -18,6 +18,7 @@ Native tools for phones, Windows and Linux — direct downloads, documented limi
 <a href="#under-the-hood"><kbd>Under the Hood</kbd></a>
 <a href="#cli--commands"><kbd>Commands</kbd></a>
 <a href="#philosophy"><kbd>Philosophy</kbd></a>
+<a href="#star-list"><kbd>★ Star List</kbd></a>
 <a href="#support"><kbd>Support</kbd></a>
 </p>
 
@@ -25,14 +26,15 @@ Native tools for phones, Windows and Linux — direct downloads, documented limi
 <a href="https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v3.6"><kbd>Download VibeCode V3.6</kbd></a>
 <a href="https://github.com/Shelby746/Shelby-VibeCode-21/releases/tag/v2.0.0"><kbd>Download VIBECODER 02</kbd></a>
 <a href="https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source/releases/tag/v2.2.0"><kbd>Download Recovery Tool 2.2</kbd></a>
+<a href="#star-list"><kbd>★ Star List</kbd></a>
 <a href="https://github.com/Shelby746?tab=repositories"><kbd>All 10 repositories</kbd></a>
 </p>
 
 </div>
 
-> A modern Android phone can already host USB devices and run a Linux userland. MediaTek servicing is the part that still sends you hunting for a Windows desktop, the matching scatter file, the right Download Agent and a compatible driver package.
+> A modern Android phone can host USB devices and run a Linux userland. MediaTek servicing still sends you hunting for a Windows desktop, the matching scatter file, the right Download Agent and a compatible driver package.
 >
-> **Shelby746 builds the toolkit around the phone.** A signed Android AI coding environment, native USB OTG ADB and Fastboot utilities, Python and Electron recovery tools for Windows and Linux, and a desktop console for the OpenCode engine — local-first, direct downloads, and checked down to the SHA-256.
+> **Shelby746 builds the toolkit around the phone.** A signed Android AI coding environment, native USB OTG ADB and Fastboot utilities, Python and Electron recovery tools for Windows and Linux, and a desktop console for the OpenCode engine — local-first, direct downloads, checked down to the SHA-256.
 
 <br />
 
@@ -72,7 +74,7 @@ Build 360 was tested on a physical arm64 phone running Android 17 at 1080 × 236
 >
 > <kbd>Android · Windows · Linux · direct downloads, no app store</kbd>
 
-Every link goes straight to its GitHub release — no app store, no Shelby account. SHA-256 values for every primary asset are listed under [Commands](#cli--commands).
+Links go straight to GitHub releases — no app store, no Shelby account. SHA-256 values for every primary asset are under [Commands](#cli--commands).
 
 | Platform | Requirements | Direct Download |
 | :--- | :--- | :--- |
@@ -92,7 +94,7 @@ Every link goes straight to its GitHub release — no app store, no Shelby accou
 3. **Windows / Linux MediaTek tools** — install the vendor USB driver first, then load a scatter file with its preloader, select the Download Agent that matches the chipset and add an auth file only if the chipset requires one. Extract portable bundles anywhere; no installer or background service is needed.
 4. **SHELBY VIBECODER 02** — run the per-user installer or the single-file portable EXE, pick a working directory in the project bar and choose the model provider in Settings. Windows SmartScreen may warn because the executables are unsigned; verify the SHA-256 first.
 
-> **Back up first.** Flashing, erasing, GSI installation, bootloader unlock and relock all touch partitions. With mismatched images they can wipe data or brick the device. Keep stock firmware and a partition backup before you write, and leave the USB cable plugged in during a flash.
+> **Back up first.** Flashing, erasing, GSI installation, bootloader unlock and relock touch partitions. Mismatched images can wipe data or brick the device. Keep stock firmware and a partition backup before writing, and leave USB plugged in during a flash.
 
 <br />
 
@@ -100,7 +102,7 @@ Every link goes straight to its GitHub release — no app store, no Shelby accou
 >
 > <kbd>Nine builds · three host platforms · one toolkit</kbd>
 
-Nine builds across three host platforms. Each build does one job for one kind of host and target — and says plainly whether it ships source, a bundle or binaries only.
+Nine builds across three host platforms. Each does one job for one host and target — and says whether it ships source, a bundle or binaries only.
 
 | Job | Build | Host → target | Distribution |
 | :--- | :--- | :--- | :--- |
@@ -120,7 +122,7 @@ Nine builds across three host platforms. Each build does one job for one kind of
 >
 > <kbd>Ten repositories · nine projects + this profile</kbd>
 
-All ten repositories on this profile, in one table: nine project repositories, plus the README you are reading.
+Ten repositories in one table: nine project repositories, plus the README you are reading.
 
 | Repository | Role | Platform | Stack / license | Latest release |
 | :--- | :--- | :--- | :--- | :--- |
@@ -137,19 +139,17 @@ All ten repositories on this profile, in one table: nine project repositories, p
 
 **Release notes and scope**
 
-- **`penumbra-MTK` is a fork, not original Shelby work.** The upstream `shomykohai/penumbra` project is an AGPL-3.0-or-later Rust crate, CLI and TUI for MediaTek devices, documented at [penumbra.itssho.my](https://penumbra.itssho.my/). Its CLI is bundled as `antumbra` 2.0.0 in the Windows and Linux recovery tools. The fork has no releases; upstream supports V5 (XFlash) and V6 (XML) devices, while older V3/Legacy chipsets remain unsupported.
-- **`GSI-Flash-Tool-v2.1` licensing.** The repository README states MIT for the menu script, documentation and repository content. Bundled `antumbra` and Android platform-tools keep their own upstream terms and notices.
-- **`shelby-recovery-tool-android` v2.0 is a trial build**, and its repository carries the APK, screenshots, release notes and bug template; the v2.0 Android source is not published there. The v1.9 source project is in the ADB Tool repository.
-- **`Shelby-Recovery-Tool-v1.0.0` is the initial release, not the current Windows build.** Its `Source/Shelby-Tool-Source.js` reading copy passes `node --check` and `tools/extract-asar.mjs` recovers the packaged module tree, but no package manifest or clean rebuild script is tracked.
-- **ShellDeck and Studio facts** for Shelby VibeCode V3.6 follow the repository README: ShellDeck provides `help`, `about`, `tools`, `txt`, `pptx`, `py` when device Python is present, `clear` and `/system/bin/sh` commands; history lives in `filesDir/shelldeck/history.txt` and is never auto-erased. Studio SVG is a local poster and raster images come from Pollinations; video is a local poster render.
+- **`penumbra-MTK` is a fork, not original Shelby work.** Upstream `shomykohai/penumbra` is an AGPL-3.0-or-later Rust crate, CLI and TUI for MediaTek devices, documented at [penumbra.itssho.my](https://penumbra.itssho.my/). Its CLI ships as `antumbra` 2.0.0 in the Windows and Linux recovery tools. This fork has no releases; upstream supports V5 (XFlash) and V6 (XML) devices, while older V3/Legacy chipsets stay unsupported.
+- **`GSI-Flash-Tool-v2.1` licensing.** The repository README states MIT for the menu script, docs and repository content. Bundled `antumbra` and Android platform-tools keep their upstream terms and notices.
+- **`shelby-recovery-tool-android` v2.0 is a trial build.** Its repository carries the APK, screenshots, release notes and bug template; v2.0 Android source is not published there. The v1.9 source project lives in the ADB Tool repository.
+- **`Shelby-Recovery-Tool-v1.0.0` is the initial release — not the current Windows build.** Its `Source/Shelby-Tool-Source.js` reading copy passes `node --check`, and `tools/extract-asar.mjs` recovers the packaged module tree; no package manifest or clean rebuild script is tracked.
+- **ShellDeck and Studio facts** come from the VibeCode V3.6 repository README. ShellDeck provides `help`, `about`, `tools`, `txt`, `pptx`, `py` when device Python is present, `clear` and `/system/bin/sh` commands; history lives in `filesDir/shelldeck/history.txt` and is never auto-erased. Studio SVG is a local poster, raster images come from Pollinations and video is a local poster render.
 
 <br />
 
 > ### Under the Hood
 >
 > <kbd>Native Android · MediaTek engine · local-first desktop</kbd>
-
-What runs where, and what it is built on:
 
 ```text
 Android arm64
@@ -170,7 +170,7 @@ Upstream engine in the desktop recovery tools: penumbra → antumbra (penumbra-M
 ```
 
 - **Android runs it natively.** Shelby VibeCode keeps a private Linux userland and the agent engine on `127.0.0.1` under a foreground service, so chat, plan, build, terminal and browser work without root or a separate terminal app. Recovery ADB Tool 1.9 and Recovery Tool 2.0 implement ADB and Fastboot over Android's USB Host API with no desktop, no external `adb`/`fastboot` binary and no root on the host phone.
-- **One MediaTek path on desktop.** Recovery Tool 2.2, GSI Flash Tool 2.1, Linux 1.0.0-trial and the initial Windows 1.0.0 all follow the same workflow: scatter + preloader, matching Download Agent, optional auth file, then partition read/write/erase or GSI, root and vbmeta flows. `antumbra` is the MediaTek CLI backend; Google's platform-tools 37.0.1 provide `adb` and `fastboot`.
+- **One MediaTek path on desktop.** Recovery Tool 2.2, GSI Flash Tool 2.1, Linux 1.0.0-trial and initial Windows 1.0.0 share one workflow: scatter + preloader, matching Download Agent, optional auth file, then partition read/write/erase or GSI, root and vbmeta. `antumbra` is the MediaTek CLI backend; Google's platform-tools 37.0.1 provide `adb` and `fastboot`.
 - **Desktop console, local by design.** SHELBY VIBECODER 02 is Electron 33, React 19 and TypeScript around the bundled OpenCode CLI over ACP/stdio. Context isolation is on and the renderer never touches `fs` or `child_process`; sessions and settings sit under `%APPDATA%\SHELBY VIBECODER 02`. There is no Shelby account, hosted backend or analytics pipeline; the only automatic non-engine request is the egress IP lookup (three public endpoints, plus an optional configured rotation POST).
 - **Encrypted release, honestly scoped.** VIBECODER v2.0.0 ships obfuscated main/preload compiled to V8 bytecode and an AES-256-GCM renderer vault with an authenticated manifest; the debug build ships readable JavaScript and no vault. That hardening protects the renderer payload at rest and raises casual-inspection cost — it is not code signing or a defence against a local attacker with debugger access, and the Windows executables are unsigned.
 - **Data stays inspectable.** Every repository documents its paths: `%APPDATA%\SHELBY VIBECODER 02` for VIBECODER settings/transcripts, `%APPDATA%\ShelbyVibecoder02\engine\config\opencode` for engine config, `data\` beside the Recovery Tool 2.2 EXE (falling back to `%APPDATA%\ShelbyRecoveryTool`), `filesDir/shelldeck/history.txt` for VibeCode ShellDeck history, and `Outputs/<date>/` for Studio files.
@@ -182,7 +182,7 @@ Upstream engine in the desktop recovery tools: penumbra → antumbra (penumbra-M
 >
 > <kbd>Download checks · build notes · full SHA-256 list</kbd>
 
-Check a download, pair a desktop engine, run the Recovery Tool 2.2 self-test or start the Linux bundle right from a terminal. Every SHA-256 value and build note sits in the collapsed section below.
+Verify a download, pair a desktop engine, run the Recovery Tool 2.2 self-test or start the Linux bundle from a terminal. SHA-256 values and build notes sit in the collapsed section below.
 
 ```powershell
 Get-FileHash .\Shelby-Vibecode-3.6-release.apk -Algorithm SHA256
@@ -260,17 +260,37 @@ c697d4c445ada895a82ad63d6226c6be222a1698eef5210f0d2e79f82b4e6f9c  Shelby-Recover
 >
 > <kbd>Local-first · labelled builds · documented limits</kbd>
 
-Four habits that shape every release.
+**Local-first, no Shelby account.** No tool needs a Shelby sign-in or hosted Shelby service. VIBECODER keeps settings and transcripts on the local machine, Recovery Tool 2.2 keeps its data folder beside the EXE, and VibeCode runs its engine on `127.0.0.1`.
 
-**Local-first, no Shelby account.** None of the tools requires a Shelby sign-in or hosted Shelby service. VIBECODER keeps settings and transcripts on the local machine, Recovery Tool 2.2 keeps its data folder beside the EXE, and VibeCode runs its engine on `127.0.0.1`.
+**Label the build for what it is.** Trial builds say trial. Initial releases say initial. Unsigned executables say unsigned. Source archives ship only where redistribution allows; every repository says whether it carries source, a bundle or docs only.
 
-**Label the build for what it is.** Trial builds say trial. Initial releases say initial. Unsigned executables say unsigned. Source archives are published only where redistribution allows, and every repository says whether it carries source, a bundle or docs only.
-
-**Document the limits.** Releases carry SHA-256 values, requirements, permissions, data paths and known limits. Where a limit exists — unsigned Windows builds, sandbox flags on Linux, 32-bit unsupported, missing fastbootd physical test, unsupported V3/Legacy MediaTek chipsets in Penumbra, or features documented from source only — it is written down instead of hidden.
+**Document the limits.** Releases list SHA-256 values, requirements, permissions, data paths and known limits. Every limit — unsigned Windows builds, sandbox flags on Linux, 32-bit unsupported, fastbootd not exercised on a physical target during packaging, V3/Legacy MediaTek chipsets unsupported in Penumbra, or features documented from source only — is written down, not hidden.
 
 **Credit the stack.** The toolkit stands on open-source work: `shomykohai/penumbra` (antumbra), Google Android platform-tools (Apache-2.0), the OpenCode CLI, Magisk (topjohnwu, GPL-3.0, included with the GSI Flash Tool 2.1 folder), IBM Plex fonts (SIL OFL) and the upstream driver and tool authors listed in each repository.
 
-**In one line:** tools that say what they are, let you verify the hash and stay yours.
+**Bottom line:** tools that say what they are, let you verify the hash and stay yours.
+
+<br />
+
+> ### Star List
+>
+> <kbd>9 project repositories · ranked by GitHub stars · checked Dec 19, 2026</kbd>
+
+Nine project repositories ranked by GitHub stars, ties alphabetical — **8 stars total** as of Dec 19, 2026. Pick one, open it and hit **Star**.
+
+| # | Repository | What it does | Stars |
+| :---: | :--- | :--- | :---: |
+| **1** | **[Shelby Recovery ADB Tool v1.9](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code)** | Native Android ADB / Fastboot over USB OTG, full source | **2** |
+| **2** | **[Shelby Recovery Tool v1.0.0](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release)** | Initial Windows portable bundle and source | **2** |
+| **3** | **[Shelby Recovery Tool V2.2](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source)** | Windows PySide6 MediaTek recovery toolkit | **2** |
+| **4** | **[Shelby Recovery Tool for Android](https://github.com/Shelby746/shelby-recovery-tool-android)** | Phone-hosted MediaTek recovery over USB OTG *(trial)* | **1** |
+| **5** | **[Shelby Recovery Tool for Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version)** | Linux x64 Electron MediaTek recovery bundle *(trial)* | **1** |
+| **6** | **[GSI Flash Tool 2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1)** | Windows GSI, root and debloat console | **0** |
+| **7** | **[penumbra-MTK](https://github.com/Shelby746/penumbra-MTK)** | Fork of `shomykohai/penumbra`; AGPL-3.0-or-later, no releases | **0** |
+| **8** | **[Shelby-VibeCode-21](https://github.com/Shelby746/Shelby-VibeCode-21)** | SHELBY VIBECODER 02 desktop console for Windows | **0** |
+| **9** | **[shelby-vibecode-android](https://github.com/Shelby746/shelby-vibecode-android)** | Shelby VibeCode V3.6 for Android | **0** |
+
+**★ Star this repo:** [github.com/Shelby746/Shelby746](https://github.com/Shelby746/Shelby746) — stars keep the releases visible.
 
 <br />
 
@@ -278,7 +298,7 @@ Four habits that shape every release.
 >
 > <kbd>Telegram community · issue tracker · release notes</kbd>
 
-Release notes, builds, help and the VibeCode source counter live in the Telegram community. Found a bug? Open an issue on the repository that matches the tool and tell us the host device, Android version, target chipset, what you tried and the relevant log. If a flash fails, attach the session log itself — a screenshot hides the lines we need.
+Release notes, builds, help and the VibeCode source counter live in the Telegram community. Found a bug? Open an issue on the matching repository with the host device, Android version, target chipset, what you tried and the log. If a flash fails, attach the session log itself — a screenshot hides the lines we need.
 
 <div align="center">
 
@@ -292,7 +312,7 @@ Release notes, builds, help and the VibeCode source counter live in the Telegram
 
 <sub>
 MIT for original repositories · AGPL-3.0-or-later for the <code>penumbra-MTK</code> fork · third-party components keep their own licenses<br />
-Built by <a href="https://github.com/Shelby746">Shelby746</a> · <a href="https://t.me/flashzingtoolx">Telegram</a> · <a href="https://github.com/Shelby746?tab=repositories">All repositories</a>
+Built by <a href="https://github.com/Shelby746">Shelby746</a> · <a href="https://t.me/flashzingtoolx">Telegram</a> · <a href="https://github.com/Shelby746?tab=repositories">All repositories</a> · <a href="#star-list">Star List</a>
 </sub>
 
 </div>
