@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=640&lines=Android+Tooling+%26+Recovery+Engineering;MediaTek+BROM+%E2%80%A2+Preloader+%E2%80%A2+Download+Agent;Local-first+AI+Developer+Tools;Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Rust" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=700&lines=Shelby+VibeCode+V5.6+is+out+now;Android+Tooling+%26+Recovery+Engineering;MediaTek+BROM+%E2%80%A2+Preloader+%E2%80%A2+Download+Agent;Local-first+AI+Developer+Tools;Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Rust" alt="Typing animation" />
 </div>
 
 <div align="center">
@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#latest-release">Latest Release</a> &nbsp;·&nbsp;
   <a href="#what-i-build">What I Build</a> &nbsp;·&nbsp;
   <a href="#featured-work">Featured Work</a> &nbsp;·&nbsp;
   <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
@@ -24,7 +25,7 @@
   <a href="#connect">Connect</a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A84FF,100:6C5CE7&height=3" width="100%" alt="" />
 
 ## ABOUT
 
@@ -37,24 +38,48 @@ Every project is built around one principle: **your device and your data stay yo
 | Focus | What I build |
 | :--- | :--- |
 | **Android** | An arm64 AI coding environment, native USB OTG ADB/Fastboot tools and phone-hosted MediaTek recovery |
-| **Desktop** | Windows and Linux recovery toolkits, and a Windows console around the OpenCode CLI |
+| **Desktop** | Windows and Linux recovery toolkits, and a Windows console around a bundled local coding engine |
 | **Foundations** | Local-first storage, SHA-256 verification and clear labeling of trial, initial and unsigned builds |
+
+---
+
+## LATEST RELEASE
+
+<p align="center">
+  <a href="https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v5.6">
+    <img src="https://raw.githubusercontent.com/Shelby746/shelby-vibecode-android/main/docs/screenshots/shelby-vibecode-5.6-banner.png" alt="Shelby VibeCode V5.6 — new wallpapers, Context theme, Liquid glass, voice input, Refresh IP and cleaner notifications" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v5.6"><img src="https://img.shields.io/badge/Download-V5.6%20APK-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Shelby VibeCode V5.6" /></a>
+  <a href="https://github.com/Shelby746/shelby-vibecode-android"><img src="https://img.shields.io/badge/Repository-shelby--vibecode--android-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shelby VibeCode repository" /></a>
+  <a href="https://github.com/Shelby746/shelby-vibecode-android/blob/main/docs/screenshots/shelby-vibecode-5.6.png"><img src="https://img.shields.io/badge/Screenshots-Home%20%2B%20About-6C5CE7?style=for-the-badge&logo=android&logoColor=white" alt="V5.6 screenshots" /></a>
+</p>
+
+**Shelby VibeCode V5.6 is out now** — a new experience with Shelby, built for Android 8.0+ arm64.
+
+- **New wallpapers and themes** — 11 dark wallpapers, 9 live drifting wallpapers, Shelby artwork as the default, Context theme over your wallpaper, Liquid glass and AMOLED true black.
+- **Token burning fixed** — the hidden Auto Jailbreak prompt overload is retired; the system prompt is capped at 1,500 tokens and sent once per session, with a 24,000-token request budget. A fresh greeting now uses about 269 tokens instead of 20,345 in v4.6.
+- **Smarter replies** — automatic model fallback when a provider blocks a response, and automatic IP refresh with resend on usage limits, up to 20 attempts.
+- **Real-time notifications** — normal replies never notify; only errors, usage-limit notices and update notices appear.
+- **Voice, video and motion** — Bengali, Tamil and Hindi voice input, real prompt-based videos at 640×360 / 20 fps, working Reduce motion and touch feedback on static glass.
 
 ---
 
 ## WHAT I BUILD
 
-> **Latest release — [Shelby VibeCode V4.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v4.6)** · Android 8.0+, arm64 · Centred top bars across the app, Shelby Auto Jailbreak option, 43-language interface, chat queueing and Tasks completed notifications.
+> **Latest release — [Shelby VibeCode V5.6](https://github.com/Shelby746/shelby-vibecode-android/releases/tag/v5.6)** · Android 8.0+, arm64 · New wallpapers, Context theme, Liquid glass, lower token usage, voice input, Refresh IP from the chat bar and real-time notifications.
 
 ### ON THE PHONE
 
-- **[Shelby VibeCode](https://github.com/Shelby746/shelby-vibecode-android)** — a local AI coding environment for Android 8.0+ arm64. Private Linux userland, agent engine on `127.0.0.1`, with chat, plan, build, terminal, browser, ShellDeck and Studio.
+- **[Shelby VibeCode](https://github.com/Shelby746/shelby-vibecode-android)** — a local AI coding environment for Android 8.0+ arm64. Private Linux userland, agent engine on `127.0.0.1`, with chat, plan, build, terminal, browser, ShellDeck, Studio, Context theme and 11 dark + 9 live wallpapers.
 - **[Shelby Recovery ADB Tool](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code)** — native ADB and Fastboot over USB OTG, built with Kotlin and Jetpack Compose. Full source published.
 - **[Shelby Recovery Tool for Android](https://github.com/Shelby746/shelby-recovery-tool-android)** — phone-hosted MediaTek recovery over USB OTG *(trial)*.
 
 ### ON THE DESKTOP
 
-- **[SHELBY VIBECODER 02](https://github.com/Shelby746/Shelby-VibeCode-21)** — Windows console around a bundled OpenCode CLI over ACP/stdio, built with Electron 33, React 19 and TypeScript.
+- **[SHELBY VIBECODER 02](https://github.com/Shelby746/Shelby-VibeCode-21)** — Windows console around a bundled local coding engine over ACP/stdio, built with Electron 33, React 19 and TypeScript.
 - **[Shelby Recovery Tool 2.2](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source)** — Python and PySide6 MediaTek recovery toolkit for Windows, with a 24-check self-test that runs without a phone attached.
 - **[GSI Flash Tool 2.1](https://github.com/Shelby746/GSI-Flash-Tool-v2.1)** — Windows console for GSI flashing, root and debloat workflows.
 - **[Shelby Recovery Tool for Linux](https://github.com/Shelby746/shelby-recovery-tool-linux-version)** — Electron bundle of the recovery toolkit for Linux x86-64 *(trial)*.
@@ -132,7 +157,21 @@ Every project is built around one principle: **your device and your data stay yo
 </div>
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shelby746&bg_color=0D1117&color=0A84FF&line=6C5CE7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+</div>
+
+<div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shelby746&theme=github_dark" width="100%" alt="Profile summary" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Shelby746&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" />
+</div>
+
+### Contribution Snake
+
+<div align="center">
+  <img src="assets/contribution-snake.svg" width="100%" alt="Animated contribution snake moving across Shelby's contribution calendar" />
 </div>
 
 ---
@@ -142,7 +181,7 @@ Every project is built around one principle: **your device and your data stay yo
 1. **Local-first by default.** No Shelby account, no hosted backend, no analytics pipeline. Sessions stay on the machine: VIBECODER under `%APPDATA%\SHELBY VIBECODER 02`, VibeCode's engine on loopback, Recovery Tool 2.2 data beside its executable.
 2. **Label every build.** Trials say trial. Initial releases say initial. Unsigned executables say unsigned. Source ships only where redistribution allows.
 3. **Document the limits.** Each project README states requirements, permissions, data paths and untested paths. Back up before flashing; vendor drivers are not bundled.
-4. **Credit the stack.** Google's Android platform-tools (Apache-2.0), Magisk (GPL-3.0, bundled with GSI Flash Tool), `shomykohai/penumbra`, the OpenCode CLI, IBM Plex fonts (SIL OFL) and every upstream author.
+4. **Credit the stack.** Google's Android platform-tools (Apache-2.0), Magisk (GPL-3.0, bundled with GSI Flash Tool), `shomykohai/penumbra`, IBM Plex fonts (SIL OFL) and every upstream author.
 
 ---
 
